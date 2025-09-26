@@ -1,0 +1,43 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sound wave icon -->
+  <g transform="translate(0, 15)">
+    <!-- Musical note -->
+    <path d="M12 8 C12 6, 14 4, 16 6 L16 24 C16 26, 14 28, 12 26 Z" fill="url(#noteGradient)" stroke="url(#noteGradient)" stroke-width="2"/>
+    <!-- Note stem -->
+    <rect x="15" y="6" width="2" height="18" fill="url(#noteGradient)"/>
+    <!-- Note flag -->
+    <path d="M17 6 L22 4 L22 8 Z" fill="url(#noteGradient)"/>
+
+    <!-- Sound waves -->
+    <g transform="translate(30, 0)">
+      <!-- Left wave -->
+      <path d="M0 15 Q5 10, 10 15 Q15 20, 20 15" stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+      <path d="M0 20 Q5 15, 10 20 Q15 25, 20 20" stroke="url(#waveGradient)" stroke-width="2" fill="none" opacity="0.6"/>
+      <path d="M0 25 Q5 20, 10 25 Q15 30, 20 25" stroke="url(#waveGradient)" stroke-width="2" fill="none" opacity="0.4"/>
+    </g>
+
+    <!-- Connecting line -->
+    <line x1="16" y1="15" x2="30" y2="15" stroke="url(#waveGradient)" stroke-width="2" opacity="0.6"/>
+  </g>
+
+  <!-- Text -->
+  <text x="70" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="url(#textGradient)">Harmonix</text>
+
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="noteGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9333ea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9333ea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9333ea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
